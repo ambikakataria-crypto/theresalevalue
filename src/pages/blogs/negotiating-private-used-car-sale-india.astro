@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Byline from '../../components/Byline.astro';
 import { displayDateFor } from '../../data/blogs';
 
 const title = 'Negotiating a private used car sale in India: the buyer\'s playbook and its counters';
@@ -17,15 +18,9 @@ const publishedOn = displayDateFor('negotiating-private-used-car-sale-india');
         <h1 class="text-4xl md:text-5xl font-serif text-navy-900 mb-4 leading-tight">
           Negotiating a private used car sale in India: the buyer's playbook and its counters
         </h1>
-        <div class="text-sm text-slate-soft">
-          {publishedOn && (
-            <>
-              <time datetime={publishedOn.iso}>{publishedOn.label}</time>
-              <span class="mx-2">·</span>
-            </>
-          )}
-          <span>13 min read</span>
-        </div>
+        {publishedOn && (
+          <Byline authorSlug="ambika-jangir-kataria" publishedDate={publishedOn.label} readTime="13 min read" />
+        )}
       </div>
 
       <div class="prose-content space-y-6 text-lg leading-relaxed text-graphite">

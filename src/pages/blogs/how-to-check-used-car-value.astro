@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EditorsTake from '../../components/EditorsTake.astro';
+import Byline from '../../components/Byline.astro';
 
 const title = 'How to check used car value in India: why every calculator shows a different price';
 const description = 'Every online tool returns a different used car value in India. Here is how to triangulate across algorithm calculators, marketplace listings, and dealer offers to land on the real market price.';
@@ -16,11 +17,7 @@ const description = 'Every online tool returns a different used car value in Ind
         <h1 class="text-4xl md:text-5xl font-serif text-navy-900 mb-4 leading-tight">
           How to check used car value in India: why every calculator shows a different price
         </h1>
-        <div class="text-sm text-slate-soft">
-          <time datetime="2026-08-30">30 August 2026</time>
-          <span class="mx-2">·</span>
-          <span>10 min read</span>
-        </div>
+        <Byline authorSlug="ambika-jangir-kataria" publishedDate="30 August 2026" readTime="10 min read" />
       </div>
 
       <div class="prose-content space-y-6 text-lg leading-relaxed text-graphite">
