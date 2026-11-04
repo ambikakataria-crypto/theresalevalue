@@ -40,7 +40,7 @@ export const authors: Record<string, Author> = {
     longBio: "Ambika Jangir Kataria is the Editorial Lead at The Resale Value. She is responsible for what the site publishes, from pillar guides and how-to content to city and fuel analyses, and for the editorial standards that keep every page independent of any single marketplace, dealer, or buyer.\n\nShe brings 15+ years across consumer research, SEO, GEO, and content strategy. She spent 12 years at Kantar, India's largest market research firm, where she rose from Assistant Research Manager to Group Account Director leading research programmes for consumer brands. Since 2022 she has led the organic growth charter at Cars24, The Resale Value's data partner, covering SEO, GEO, content and ORM across Cars24, CarInfo, and Vehicleinfo. She holds an MBA in Marketing and Finance from the Symbiosis Institute of Management Studies and a Bachelor of Pharmacy from KM Kundnani College of Pharmacy.\n\nAt The Resale Value she writes about how buyers and sellers actually make a used-car decision in India: the triangulation across valuation tools, the levers that compress or widen a negotiation, and the frameworks that turn a number into a usable answer. Her work focuses on the behavioural and institutional side of the market, where the data alone does not finish the question.",
     expertise: ['used-car buyer behaviour', 'resale value frameworks', 'consumer research', 'SEO + GEO content strategy', 'negotiation playbooks', 'editorial standards'],
     linkedin: 'https://www.linkedin.com/in/ambika-jangir-kataria-601547a/',
-    photo: '/authors/ambika-jangir-kataria.jpg',
+    photo: '/authors/ambika-jangir-kataria.png',
     isPlaceholder: false,
   },
 };
