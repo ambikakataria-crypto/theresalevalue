@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Byline from '../../components/Byline.astro';
 import { displayDateFor } from '../../data/blogs';
 
 const title = 'Used car resale value by city: Delhi vs Mumbai vs Bengaluru (2026 data)';
@@ -17,15 +18,9 @@ const publishedOn = displayDateFor('used-car-resale-value-by-city-india');
         <h1 class="text-4xl md:text-5xl font-serif text-navy-900 mb-4 leading-tight">
           Used car resale value by city: Delhi vs Mumbai vs Bengaluru (2026 data)
         </h1>
-        <div class="text-sm text-slate-soft">
-          {publishedOn && (
-            <>
-              <time datetime={publishedOn.iso}>{publishedOn.label}</time>
-              <span class="mx-2">·</span>
-            </>
-          )}
-          <span>14 min read</span>
-        </div>
+        {publishedOn && (
+          <Byline authorSlug="vaishnav-mishra" publishedDate={publishedOn.label} readTime="14 min read" />
+        )}
       </div>
 
       <div class="prose-content space-y-6 text-lg leading-relaxed text-graphite">
