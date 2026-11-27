@@ -608,6 +608,14 @@
     "Because Kia is a newer entrant than Hyundai or Maruti in India, its dealer and service network, while now extensive in metros, is thinner in smaller towns, which mildly tempers resale outside major cities relative to an equivalent Hyundai or Maruti product. This shows up as a modestly steeper depreciation curve for the Seltos than for the Creta in non-metro resale data.",
     "The GTX+ and X-Line turbo-DCT variants, positioned as the sporty flagship trims, have developed a strong enthusiast following in the used market, and well-kept examples with full service history often trade close to naturally aspirated cars several months newer."
   ],
+  "commonIssues": [
+    "7-speed DCT jerkiness in stop-go traffic on 1.5 turbo-petrol units above 40,000 km. Characteristic of dry-clutch DCTs rather than a defect. Budget ₹15,000 to ₹20,000 for clutch-pack service around 70,000 km.",
+    "Infotainment system freezes and random reboots on 2019 to 2020 units. A dealer software update introduced in late 2021 resolves it; verify the flash was applied in the service record.",
+    "Diesel DPF regeneration warning light on city-use-dominant 1.5 CRDi units below 15,000 km annual run. A 100 km continuous highway run typically clears it. Buyers running under 10,000 km a year should avoid this trim.",
+    "Panoramic sunroof drainage clog on GTX+ and X-Line variants driven in tree-heavy areas, identical to the Hyundai Creta pattern. Routine cleaning solves it; ingress into the A-pillar is the risk if ignored.",
+    "Front brake rotor warping causing steering vibration on 2019 to 2021 units above 30,000 km, particularly in hilly cities. Resurface at ₹2,500 to ₹4,000 or replace at ₹6,000 to ₹8,000 per pair.",
+    "Rear hatch strut weakness on 2019 to 2020 units, where the tailgate no longer holds position in cold mornings. Strut replacement is ₹2,500 to ₹4,000 at authorised service."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Kia Seltos?",
@@ -622,12 +630,12 @@
       "a": "The Seltos depreciates slightly faster than its platform-mate Creta in percentage terms, largely because Kia's non-metro service network is thinner than Hyundai's, though the gap is modest and both sit above the midsize-SUV segment average of about 48% retention at five years."
     },
     {
-      "q": "How much does a Seltos depreciate per year?",
-      "a": "The Seltos loses about 18% of its value in year one, a further 9 points in year two, then settles into roughly 6% annual declines from year three onward, reaching about 50% retention at five years."
+      "q": "Is the 2023 Seltos facelift worth the used-market premium over pre-facelift?",
+      "a": "The 2023 facelift carries a 6 to 9% used-market premium over equivalent pre-facelift (2019 to 2022) Seltos variants at the same km band. The premium is worth paying for buyers planning 3+ years of ownership because the ADAS, bigger screens, and redesigned dashboard are increasingly expected at this price point and will narrow the gap further by 2028. Buyers planning to resell within 18 months get better value from a well-kept 2022 GTX+ turbo-DCT."
     },
     {
-      "q": "Which city gives the best resale price for a Seltos?",
-      "a": "Mumbai and Bengaluru currently trade at about +3% above the national mid, driven by strong demand for feature-rich SUVs among urban professionals, while Kolkata trades roughly -2% below it."
+      "q": "Which Seltos variant holds the strongest 5-year residual?",
+      "a": "The 1.5 diesel automatic on HTX+ trim holds the highest residual at five years, followed closely by the 1.5 turbo-petrol DCT on GTX+. Base HTE and HTK naturally aspirated manual trims trade 8 to 10% below HTX+ at the same age, a wider spread than Kia's new-car pricing predicts, because the base trims lack the feature expectations used buyers bring to the Seltos nameplate."
     }
   ],
   "relatedModels": [

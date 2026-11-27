@@ -608,6 +608,14 @@
     "Within the lineup, 4WD variants hold a clear resale edge over 2WD, since serious off-road buyers specifically seek out the shift-on-the-fly transfer case, and the diesel mHawk engine remains slightly more sought after than the mStallion turbo-petrol for long-distance and off-road use, even though petrol take-rates have risen in cities. Automatic transmission Thars, a relatively recent addition, are still a minority of used-market supply and trade at a premium where available.",
     "The Thar's soft-top and hard-top body styles, limited rear practicality, and firm low-speed ride are known trade-offs that matter less at resale than they would on a family SUV, because the buyer pool is self-selecting. The 2024 launch of the five-door Thar Roxx expanded the nameplate's family appeal but has not meaningfully dented demand for the original three-door, which continues to be bought as a dedicated weekend and off-road vehicle."
   ],
+  "commonIssues": [
+    "Soft-top canvas fraying on 2020 to 2022 three-door units above 40,000 km, especially cars parked outdoors. Replacement cost ₹15,000 to ₹22,000 from authorised accessories.",
+    "4WD transfer case actuator failure on early 2020 to 2021 units above 50,000 km, typically a dealer-replaced electronic module at ₹18,000 to ₹25,000. Check that 4H and 4L both engage during inspection.",
+    "Hard-top roof seal leaks on 2020 to 2022 units during monsoon, usually a weather-strip replacement at ₹3,000 to ₹5,000. Water stains on the headliner or A-pillar at inspection are a tell.",
+    "Fuel tank sensor error on 2020 to 2021 diesel units causing inaccurate fuel-gauge readings. Sensor replacement at ₹4,000 to ₹6,000 at authorised service.",
+    "Wheel arch and underbody rust on 2020 to 2021 units driven on salt-affected coastal or snow-affected hill routes. Underbody treatment at inspection is ₹3,000 to ₹5,000; check closely if the car was registered in Goa, Mumbai coastal belt, or Himachal.",
+    "Infotainment Android Auto connectivity dropouts on 2020 to 2021 LX units, resolved by the 2022 software update. Confirm the update was applied."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Mahindra Thar in India?",
@@ -622,12 +630,12 @@
       "a": "Diesel 4WD variants command a small but consistent premium over equivalent petrol Thars in the used market, since serious off-road and long-distance buyers specifically seek out the mHawk diesel. The gap is narrow, typically within 5–6%, and has closed further as the mStallion turbo-petrol's urban take-rate has grown."
     },
     {
-      "q": "How much does a Thar depreciate per year?",
-      "a": "Roughly 10% in year one and a further 7% in year two, noticeably slower than the typical SUV curve. By five years a Thar still retains about 66% of its ex-showroom value, compared to a segment average of around 49%."
+      "q": "Does the five-door Thar Roxx affect three-door Thar resale value?",
+      "a": "No material impact so far. The Roxx launched in late 2024 and targets a different buyer: families wanting an SUV with real rear-passenger space. The three-door Thar continues to be bought by weekend off-roaders and enthusiast first owners, a self-selecting pool. If anything, the Roxx taking family-SUV demand away from the three-door has reinforced the three-door's enthusiast positioning and kept its percentage retention stable."
     },
     {
-      "q": "Which city gives the best resale price for a Thar?",
-      "a": "Bengaluru currently trades at approximately +4% above the national mid, reflecting a strong base of young, off-road-oriented buyers, with Delhi NCR and Pune close behind at +3% each. Kolkata is the softest market at around −2%."
+      "q": "Does a hard-top or soft-top Thar hold value better used?",
+      "a": "Hard-top units hold 3 to 5% above equivalent soft-top at the same age and km, driven by weather resistance and the perception of lower long-term maintenance. The gap widens in monsoon-heavy markets (Mumbai, Kochi, Goa) and narrows in dry markets (Delhi NCR, Ahmedabad). Soft-top units with a recent canvas replacement in service records close the gap meaningfully."
     }
   ],
   "relatedModels": [

@@ -384,6 +384,14 @@
     "The i20 competes for the same buyers as the Swift but is priced and positioned a notch higher, which narrows its addressable resale market slightly, since fewer non-metro buyers shop at this price point for a hatchback rather than stepping into a compact SUV. This shows up as a marginally steeper depreciation curve than the segment-leading Swift, even though the i20 comfortably outperforms the hatchback segment average overall.",
     "Hyundai's dealer network, while extensive, is somewhat thinner than Maruti's in smaller towns, and this is reflected in city-level resale variance: metro markets with strong Hyundai service presence hold value noticeably better than non-metro markets for the i20."
   ],
+  "commonIssues": [
+    "7-speed DCT jerkiness in stop-go traffic on turbo-petrol N Line units above 40,000 km, same dry-clutch behaviour as the Venue and Creta. Budget ₹15,000 to ₹18,000 for clutch-pack service around 70,000 km.",
+    "iMT clutch sensor error codes on 2021 to 2023 Sportz turbo units. Sensor replacement at ₹3,500 to ₹5,000 clears the check-engine light.",
+    "BlueLink connectivity dropouts on 2020 to 2021 units before the 2022 firmware flash. Dealer-side fix; check service history for the update.",
+    "AC evaporator odour on 2020 to 2022 units above 40,000 km, typically a cabin filter change plus evaporator foam treatment at ₹1,500 to ₹3,000.",
+    "Rear suspension bush wear on 2020 to 2022 units above 50,000 km causing a clunk over broken roads. Bush replacement ₹4,000 to ₹6,000.",
+    "Touchscreen responsiveness drops on 2020 to 2021 Asta units in cars used primarily in hot climates. Software update and screen recalibration at authorised service, included under warranty if applicable."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Hyundai i20?",
@@ -398,12 +406,12 @@
       "a": "The i20 is priced a notch above the Swift and draws from a slightly smaller pool of hatchback-focused buyers, many of whom step into a compact SUV instead at this price. Combined with Maruti's denser non-metro service network advantage, this gives the i20 a marginally steeper resale curve than the Swift, though it still sits comfortably above the hatchback segment average."
     },
     {
-      "q": "How much does an i20 depreciate per year?",
-      "a": "The i20 loses about 18% of its value in year one, a further 9 points in year two, then roughly 6-7% annually through year five, reaching about 49% retention."
+      "q": "Is the i20 N Line worth the used-market premium over Asta turbo?",
+      "a": "The N Line carries a 4 to 7% used-market premium over the equivalent Asta turbo-DCT at the same age and km band. For buyers who value the sportier suspension tune, exhaust note, and cosmetic differentiation, the premium is justified because the N Line has developed a distinct enthusiast following that holds residuals firmly. For buyers primarily seeking feature content, Asta turbo-DCT delivers 90% of the feature set at a lower acquisition cost."
     },
     {
-      "q": "Which city gives the best resale price for an i20?",
-      "a": "Mumbai and Bengaluru currently trade at about +3% above the national mid, while Kolkata trades roughly -3% below it, reflecting softer hatchback demand in that market."
+      "q": "Does a sunroof add resale value on a used i20?",
+      "a": "Marginally, around 1 to 2% at resale on Asta and N Line trims, but only on units with clean service records showing drain cleaning. The i20's sunroof has fewer reported drainage issues than the Creta's panoramic unit, but used buyers still check for it. Non-sunroof units on Sportz trim trade at a fair discount; non-sunroof units on Asta are rare and trade softer than the ex-showroom gap predicts."
     }
   ],
   "relatedModels": [

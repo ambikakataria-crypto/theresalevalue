@@ -378,6 +378,14 @@
     "Buyer demographics for the Neo skew heavily toward fleet operators, rural and semi-urban commercial users, and first-time SUV buyers moving up from a hatchback, rather than urban passenger-car shoppers. That's why it tends to trade firmer in commercially active markets like Chennai and Ahmedabad than in tech-metro cities such as Bengaluru and Mumbai, where compact-SUV buyers lean more toward petrol crossovers.",
     "Because the Neo is diesel-only, it carries more policy exposure than most of its rivals, particularly in Delhi NCR where NGT rules bar over-10-year-old diesel vehicles from registration. Offsetting that, the body-on-frame construction gives it unusually strong third- and fourth-owner demand for load-carrying and rough-road use, which keeps depreciation from Mahindra's diesel compact SUV from falling off a cliff the way it might for a monocoque rival."
   ],
+  "commonIssues": [
+    "Clutch wear on 2021 to 2022 units used in hilly or load-heavy applications above 60,000 km. Clutch kit replacement ₹12,000 to ₹18,000 at authorised service.",
+    "Propeller shaft centre-bearing knock on rear-wheel-drive units above 70,000 km, especially cars used on broken roads. Bearing replacement at ₹4,000 to ₹6,000.",
+    "Front suspension noise on 2021 to 2022 units above 50,000 km, typically a bush or mount replacement at ₹3,000 to ₹5,000. More common on cars used in commercial applications.",
+    "Instrument cluster backlight dimming on 2021 to 2022 units; cluster replacement at ₹4,000 to ₹7,000 at authorised service.",
+    "AC cooling drop-off on 2021 to 2022 units in cars that have missed cabin filter changes or routine condenser cleans. Full AC service ₹2,500 to ₹4,000.",
+    "Rust development around the rear wheel arches on 2021 units registered in coastal cities (Goa, Mumbai, Chennai). Underbody treatment at inspection is ₹3,000 to ₹5,000; check closely for salt exposure history."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Mahindra Bolero Neo?",
@@ -392,12 +400,12 @@
       "a": "It narrows the buyer pool compared with multi-fuel rivals, and in Delhi NCR specifically, NGT rules on ageing diesel vehicles apply a roughly 3% discount versus the national baseline. In commercially active markets like Chennai and Ahmedabad, demand from fleet and rural buyers more than offsets this, with resale running 2–3% above baseline."
     },
     {
-      "q": "How much does a Bolero Neo depreciate per year?",
-      "a": "The Bolero Neo depreciates around 17% in the first year, then roughly 5–7% per year through year five, reaching about 52% retention at five years — broadly in line with the body-on-frame SUV category."
+      "q": "Will the NCR 10-year diesel rule crush Bolero Neo resale after 2031?",
+      "a": "Yes, meaningfully for cars currently registered in NCR. A 2021 Bolero Neo registered in NCR hits the 10-year diesel cutoff in 2031 and becomes ineligible for re-registration in NCR. Resale in NCR typically softens 12 to 18 months before the cutoff as buyers factor in the remaining registration life. However, NCR-registered Bolero Neo cars have a viable export market to non-NCR states, where ladder-frame commercial-use demand remains strong well past year 10."
     },
     {
-      "q": "Which city gives the best resale price for a Bolero Neo?",
-      "a": "Ahmedabad currently trades around 3% above the national mid, followed by Chennai at roughly 2% above, both reflecting strong diesel and commercial-use demand. Delhi NCR trades about 3% below baseline due to diesel age-registration restrictions."
+      "q": "Does body-on-frame construction help or hurt Bolero Neo resale?",
+      "a": "It helps meaningfully at year five and beyond. Monocoque compact-SUV rivals (Brezza, Venue, Sonet) see steep percentage depreciation past 100,000 km because their chassis are not built for extended commercial use. The Neo's ladder-frame platform retains structural integrity through 150,000+ km, which keeps third- and fourth-owner demand active. This is why the Neo's 10-year retention curve is shallower than its three-year curve would predict."
     }
   ],
   "relatedModels": [

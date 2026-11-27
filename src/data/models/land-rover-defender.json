@@ -590,6 +590,14 @@
     "Running costs are the single biggest factor pulling down resale value in percentage terms. Authorised service centres are limited to a handful of major cities, parts are imported, and routine maintenance on the air suspension and electronics common to this generation can be expensive outside the factory warranty period, which pushes many used buyers toward certified pre-owned programmes rather than private resale and compresses what private sellers can realistically ask.",
     "Despite the steep percentage depreciation typical of ultra-luxury imports, the Defender retains a genuine enthusiast following built on its design heritage and real off-road capability, and exceptionally low-mileage, well-documented examples in sought-after configurations like the V8 can hold a floor value that mass-market large SUVs in rupee terms never approach, even as their retention percentage looks weaker on paper."
   ],
+  "commonIssues": [
+    "Air suspension failure on 2020 to 2022 L663 units above 40,000 km, often a compressor replacement at ₹1.5 to ₹2.5 lakh outside warranty. The single most expensive known issue; verify air suspension functions at all height settings during inspection.",
+    "Infotainment system freezes and reboots on 2020 to 2022 units before the 2023 software update. Dealer flash resolves it; verify in service history.",
+    "Door latch electrical faults on 2020 to 2021 units, typically a latch assembly replacement at ₹25,000 to ₹40,000 at authorised service.",
+    "12V battery drain issues on 2020 to 2021 units left unused for extended periods, often requiring a battery replacement at ₹15,000 to ₹25,000. Daily-driven units rarely show this.",
+    "Front differential seal leak on 2020 to 2021 diesel units above 50,000 km, typically a seal replacement at ₹30,000 to ₹50,000 including labour.",
+    "Panoramic sunroof mechanism sticking on 2020 to 2021 units in dusty environments; actuator or rail cleaning at ₹15,000 to ₹25,000 at authorised service."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Land Rover Defender in India?",
@@ -604,12 +612,12 @@
       "a": "The Defender loses roughly 22% of value in its first year, a further 10-12% in year two, then continues declining 5-8% annually, settling around 41% retention at the five-year mark."
     },
     {
-      "q": "Does the Defender V8 hold value better than the diesel variants?",
-      "a": "The V8 petrol depreciates at a similar percentage rate to other Defenders, but because its starting price is far higher, a clean low-mileage V8 can still command a meaningfully larger absolute resale value than any diesel variant at the same age."
+      "q": "Should I buy a used Defender privately or through the Approved Pre-Owned programme?",
+      "a": "Approved Pre-Owned is strongly recommended over private sale for Defender buyers. The programme includes a comprehensive inspection, warranty extension, and service history verification, all of which are hard to replicate in a private purchase. The premium over private sale is typically 8 to 12%, but given that a single out-of-warranty air suspension or electronics repair can run 1.5 to 3 lakh, the APO premium often pays for itself inside the first 12 months of ownership."
     },
     {
-      "q": "Where is the Defender easiest to resell in India?",
-      "a": "Delhi NCR and Mumbai concentrate the large majority of India's Defender ownership and used-buyer interest, trading roughly 4% above the national mid, while cities like Kolkata and Chennai see very few listings and longer selling cycles."
+      "q": "Which Defender variant has the best resale value in India?",
+      "a": "The 110 D300 diesel in SE or HSE trim holds the strongest residual in the used Indian market because it balances capability, feature content, and running cost better than either the entry D250 or the V8 petrol flagship. The V8 petrol trades at a higher absolute rupee value but at a steeper percentage depreciation because of its much higher running costs. The 90 three-door trades softer than the 110 because the Indian buyer pool overwhelmingly prefers the five-door."
     }
   ],
   "relatedModels": [

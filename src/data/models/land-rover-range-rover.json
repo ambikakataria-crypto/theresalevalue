@@ -784,6 +784,14 @@
     "Buyers for used Range Rovers are concentrated almost entirely in Mumbai, Delhi NCR, and Bengaluru, where the combination of high-net-worth demand, authorized service infrastructure, and import-car culture supports a functioning resale market. Outside these three cities, demand drops sharply and sellers typically have to transport the car to a major metro to find a buyer at a reasonable price.",
     "Diesel variants have historically resold a little better than equivalent petrol in India because of their efficiency advantage at this size and weight, but the V8 petrol Autobiography and SV trims hold a disproportionate enthusiast following that keeps their percentage depreciation slightly shallower than the six-cylinder diesel and petrol variants beneath them, despite the V8's much higher running costs."
   ],
+  "commonIssues": [
+    "Air suspension compressor failure on 2022 to 2023 L460 units above 30,000 km, often a replacement at ₹2 to ₹3.5 lakh outside warranty. Verify at inspection the car sits level and all height-adjust modes work.",
+    "Infotainment Pivi Pro screen freezes on early 2022 units before the 2023 firmware update. Dealer software flash resolves it.",
+    "48V mild-hybrid battery degradation on 2022 to 2023 diesel units above 40,000 km, flagged by a battery service message. Battery module replacement at ₹80,000 to ₹1.2 lakh at authorised service.",
+    "Rear tailgate electrical motor failures on 2022 units, typically a motor assembly replacement at ₹40,000 to ₹60,000 at authorised service.",
+    "Front suspension bush wear on 2022 to 2023 units above 50,000 km causing vague steering response. Bush replacement at ₹60,000 to ₹90,000 for both sides.",
+    "Climate control actuator failure on 2022 units causing uneven cooling or heating across the four-zone system; actuator replacement at ₹25,000 to ₹40,000 per zone."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Range Rover in India?",
@@ -798,12 +806,12 @@
       "a": "Mumbai and Delhi NCR currently trade at roughly +4% above the national mid, with Bengaluru close behind at about +3%, since used-Range-Rover demand is concentrated almost entirely in these three cities. Outside them, this data shows resale value falling 3-4% below the national mid or more."
     },
     {
-      "q": "Does the diesel Range Rover hold value better than the petrol?",
-      "a": "Diesel variants have historically held a slight efficiency-driven edge in resale over the six-cylinder petrol, though the V8 Autobiography and SV trims maintain a disproportionate enthusiast following that keeps their percentage depreciation only slightly behind the six-cylinder variants despite much higher running costs."
+      "q": "Should I buy a used Range Rover from outside my city?",
+      "a": "Only if you have a trusted inspection partner or dealer in the source city. Range Rover service infrastructure is concentrated in Mumbai, Delhi NCR, and Bengaluru; buying from a seller in a different city means inspection logistics are harder and any post-sale service issue requires relocating the car to an authorised centre. Factor ₹60,000 to ₹1.2 lakh for interstate transport plus temporary registration. For buyers outside the three metro markets, Approved Pre-Owned purchases from a local dealer are the more practical path."
     },
     {
-      "q": "How much does a Range Rover depreciate per year?",
-      "a": "A Range Rover loses around 28% of its value in the first year alone and continues depreciating 10-12% annually through year five, landing at roughly 33% retention, a markedly steeper curve than almost any mass-market SUV sold in India."
+      "q": "V8 petrol or inline-six diesel: which Range Rover variant resells better?",
+      "a": "The inline-six diesel trades firmer on a percentage retention basis because its running costs are closer to what the used-import luxury-SUV buyer pool can absorb. The V8 petrol Autobiography and SV trim examples carry a disproportionate enthusiast following that keeps their percentage depreciation slightly shallower than the entry petrol variants, but higher than the diesel. In absolute rupee terms the V8 holds enormous residual value, just at a steeper percentage decline."
     }
   ],
   "relatedModels": [

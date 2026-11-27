@@ -608,6 +608,14 @@
     "Compact SUVs as a class have displaced hatchbacks as the default first car for a large share of urban Indian buyers over the last five years, and the Venue has been a consistent beneficiary of that shift. Resale demand is strongest in cities with younger, SUV-preferring buyer pools, while more price-sensitive markets continue to favour the cheaper 1.2-litre variants.",
     "The N Line variant, introduced as a sportier trim rather than a mechanically distinct model, trades close to the equivalent SX(O) turbo-DCT variant at resale. Buyers value the cosmetic differentiation but are not yet paying a structural premium for it the way they might for a genuinely different model."
   ],
+  "commonIssues": [
+    "7-speed DCT clutch-pack wear on 1.0 turbo-petrol units above 50,000 km in city-dominant use. Service cost around ₹18,000 to ₹22,000 at authorised service, slightly higher than the Creta's DCT because of parts routing.",
+    "BlueLink connectivity dropouts on 2019 to 2021 units before the 2022 firmware update. Dealer-side flash resolves it; check service record for completion.",
+    "Front suspension noise over speed breakers on 2019 to 2020 units above 40,000 km, typically a link rod or strut mount issue. Repair cost ₹3,000 to ₹6,000.",
+    "Rear wheel bearing hum on 2019 to 2021 units above 60,000 km, especially in cars that have run on broken roads. Bearing replacement at ₹4,000 to ₹6,000 per side.",
+    "iMT clutch sensor error codes on 2020 to 2022 N Line units, typically a sensor replacement at ₹3,500 to ₹5,000. Does not affect drivability but triggers check engine light.",
+    "AC cooling drop-off on 2019 to 2021 units in cars that have missed cabin filter changes; a full AC service including condenser clean is ₹2,500 to ₹4,000."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Hyundai Venue?",
@@ -622,12 +630,12 @@
       "a": "The Venue's five-year retention of roughly 50% is a shade above the compact-SUV segment average of about 48% used here, benefiting from Hyundai's dealer density and strong brand trust relative to newer entrants in the segment."
     },
     {
-      "q": "How much does a Venue depreciate per year?",
-      "a": "The Venue depreciates around 17% in year one, a further 9 points in year two, and then 6-7% annually through year five, landing at roughly 50% retention."
+      "q": "Should I pick a 2023 facelift Venue or a 2022 pre-facelift used?",
+      "a": "The 2023 facelift trades 7 to 10% above equivalent pre-facelift units at the same age and km, driven by the ADAS add-on, new dashboard, and dedicated N Line trim. For buyers keeping the car 3+ years, the facelift is worth the premium because the pre-facelift will re-rate down further by 2028. For 12 to 18 month flip plans, a 2022 SX(O) turbo-DCT at the pre-facelift price offers better rupee value per month."
     },
     {
-      "q": "Which city gives the best resale price for a Venue?",
-      "a": "Bengaluru and Delhi NCR currently trade at about +3% above the national mid, driven by strong SUV demand among younger buyers, while Kolkata trades roughly -2% below it."
+      "q": "Which Venue variant has the strongest residual for resale?",
+      "a": "The SX(O) turbo-DCT holds the highest residual at three and five years, followed by the SX turbo-iMT. The 1.2 NA manual on S and E trims trades 8 to 11% below SX(O) at the same vintage, a wider gap than the ex-showroom pricing predicts because used buyers in this segment overwhelmingly want the turbo-automatic combination."
     }
   ],
   "relatedModels": [

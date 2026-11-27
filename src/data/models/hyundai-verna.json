@@ -396,6 +396,14 @@
     "The turbo-GDI variants, offered with either a 7-speed DCT or a clutchless manual iMT, appeal to a smaller but more enthusiast-driven buyer pool than the naturally aspirated range. These variants hold their value only marginally better than the standard engine in absolute percentage terms, since the segment they compete in is niche and the DCT's long-term reliability reputation among used buyers is still being established.",
     "Hyundai's dealer network and HMove connected-car features, standard from mid-trim upward, support resale among younger, tech-oriented buyers, but the Verna's overall depreciation curve remains a touch steeper than segment-leading Maruti sedans, largely because Hyundai's resale ecosystem outside metros is thinner than Maruti's."
   ],
+  "commonIssues": [
+    "7-speed DCT clutch-pack wear on 1.5 turbo-GDI SX(O) units above 50,000 km, same architecture as Creta T-GDi. Service around ₹18,000 to ₹22,000 at authorised dealer.",
+    "Electronic parking brake malfunction warning on 2023 sixth-gen units above 30,000 km, typically a module reset at authorised service. Covered under warranty if applicable.",
+    "BlueLink connectivity dropouts on early 2023 units before the mid-2024 firmware update. Dealer flash resolves it; verify in service history.",
+    "Front suspension clunk over speed breakers on 2020 to 2022 fifth-gen units above 60,000 km, typically a strut mount or bush replacement at ₹5,000 to ₹8,000.",
+    "Panoramic sunroof drain clog on 2023 sixth-gen SX(O) units, following the pattern seen across the Hyundai range. Routine cleaning solves it.",
+    "iMT clutch pedal creak on 2023 turbo units above 25,000 km, a pedal bushing replacement at ₹1,500 to ₹2,500."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Hyundai Verna in India?",
@@ -410,12 +418,12 @@
       "a": "The Verna's three-year retention of about 58% trails the Dzire's roughly 65%, reflecting Maruti's larger service network, stronger fleet and taxi demand floor, and the broader shift of urban buyers away from sedans toward SUVs, a trend that affects Hyundai's sedan range more than Maruti's high-volume compact models."
     },
     {
-      "q": "How much does a Verna depreciate per year?",
-      "a": "Roughly 21% in year one and 12% more in year two, before settling into 7–8% annual declines. The five-year retention of about 45% sits a touch below the sedan segment average of 46%."
+      "q": "Should I pick a 2023 Verna or hold out for a used Honda City?",
+      "a": "At the same budget, the 2023 Verna delivers a more modern feature set (ADAS, larger screens, turbo-GDI option) while the Honda City delivers a more conservative sedan buyer base and slightly firmer third-owner residuals. For buyers planning 3+ years of ownership and selling privately, the Verna wins on feature value. For buyers planning to sell to a dealer at year five, the City's residual advantage narrows the gap."
     },
     {
-      "q": "Which city gives the best resale price for a Verna?",
-      "a": "Mumbai and Bengaluru currently trade at approximately +2% above the national mid on tight supply and strong IT-corridor demand. Kolkata is the softest market at around −3%, reflecting a broader cooling in sedan demand."
+      "q": "Which Verna variant has the strongest 5-year residual?",
+      "a": "The 1.5 turbo-GDI SX(O) DCT on the 2023 sixth-gen holds the highest residual, driven by its ADAS and feature-first positioning. The 1.5 NA petrol on EX and S trims trades 7 to 9% below SX(O) at the same age, a wider gap than the ex-showroom pricing predicts, because the Verna's buyer pool strongly prefers the feature-loaded top trim."
     }
   ],
   "relatedModels": [

@@ -590,6 +590,14 @@
     "A large share of Aura registrations go through ride-hailing and corporate fleets, since sub-four-metre sedans remain a preferred shape for airport and city taxi work. Fleet-run cars typically carry higher odometer readings relative to age than personally owned cars, which is the single biggest factor pulling down the Aura's resale compared to showroom-only models like the Verna, and buyers should weight service history more heavily than age alone when assessing a used Aura.",
     "Factory CNG, available on the S trim, trades firmer than equivalent petrol in Delhi NCR and Ahmedabad where piped gas infrastructure is dense, while in cities with thinner CNG networks the petrol variant is easier to resell. Overall the Aura's resale curve mirrors the broader budget-sedan segment: a sharp first-year drop followed by a steadier decline, with Hyundai's wide service network acting as the main support for value retention beyond year five."
   ],
+  "commonIssues": [
+    "Fleet-cycle odometer discrepancies on 2020 to 2022 units previously registered to taxi or ride-hailing operators. RTO records at inspection are the only reliable check; private-first-owner cars trade 10 to 15% above fleet-cycled equivalents.",
+    "1.0 turbo-GDI DCT jerkiness on 2020 to 2022 units above 40,000 km, same dry-clutch architecture as the larger Hyundai DCT models. Clutch-pack service around ₹15,000.",
+    "Factory CNG regulator issues on 2021 to 2022 S CNG units above 50,000 km; regulator replacement at ₹4,000 to ₹6,000 at authorised service. Check CNG kit certification is current.",
+    "AC cooling drop-off on 2020 to 2021 units that have been in fleet use, often a condenser clean plus cabin filter change at ₹2,500 to ₹4,000.",
+    "Rear suspension bush wear on fleet-cycled 2020 to 2021 units above 70,000 km, ₹3,000 to ₹5,000 to replace. Personally-owned cars rarely show this below 80,000 km.",
+    "Door seal wear on fleet-run 2020 to 2022 units causing wind noise at highway speeds; seal replacement at ₹2,000 to ₹3,500 per door."
+  ],
   "faq": [
     {
       "q": "What is the resale value of a Hyundai Aura in India?",
@@ -604,12 +612,12 @@
       "a": "The Aura loses roughly 17% of value in its first year and another 9-10% in year two, settling into a 7-8% annual decline through years three to five, landing at approximately 51% retention at the five-year mark."
     },
     {
-      "q": "Does heavy taxi or fleet use hurt Aura resale?",
-      "a": "Yes, meaningfully. A large portion of Auras are registered to ride-hailing fleets, and these units typically carry far higher kilometres for their age. Buyers should check the RC for commercial registration and weigh actual kilometres over the model year."
+      "q": "How do I spot a fleet-cycled Aura from a private-owner Aura?",
+      "a": "Check the RC book for ownership history and company name entries. Fleet-cycled cars often show a company (Ola, Uber, or taxi operator) as a previous owner; private cars show individuals only. Odometer against age is the next check: above 25,000 km per year of age strongly suggests fleet use. Service records at an authorised dealer with regular private-use intervals also support a personal-owner history. Fleet-cycled Aura cars trade 10 to 15% below equivalent private-owner units."
     },
     {
-      "q": "Which city gives the best resale price for a Hyundai Aura?",
-      "a": "Delhi NCR currently trades at roughly +3% above the national mid on the strength of CNG demand, while Kolkata trades at around -3% due to softer overall sedan demand in that market."
+      "q": "Is factory CNG Aura a better used-car buy than petrol?",
+      "a": "In Delhi NCR, Ahmedabad, and other dense CNG-infrastructure cities, factory CNG Aura trades 4 to 6% above equivalent petrol because of lower running costs. In Bengaluru, Mumbai, and Pune where CNG stations are thinner, factory CNG trades at parity or slightly below petrol. Aftermarket CNG retrofits are heavily penalised at resale (15 to 20% below equivalent petrol) and should be avoided."
     }
   ],
   "relatedModels": [
