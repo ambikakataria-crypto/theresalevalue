@@ -634,7 +634,11 @@
     "The Creta has been India's best-selling mid-size SUV in most quarters since 2015 and holds value close to the top of its segment. Its resale strength is a function of two things: sustained demand for SUV body-styles across every metro and non-metro, and Hyundai's extensive service network second only to Maruti.",
     "The January 2024 facelift brought a substantially new design language, ADAS Level 2, and a re-tuned suspension. On the used market, pre-facelift 2020 to 2023 Creta cars have re-rated downwards by 4 to 6% since the facelift's arrival, larger than a typical mid-cycle refresh would trigger.",
     "Diesel Creta continues to hold value better than petrol despite the shrinking diesel share in new-car sales. Automatic diesel variants are the highest-liquidity permutation, particularly the SX and SX(O) trims. The 10-year NCR diesel cutoff is priced into 2015 to 2016 Creta diesels but does not yet affect 2020+ cars materially.",
-    "The 1.4L T-GDi turbo petrol offered on the 2020 to 2023 SX(O) variant has weaker resale than the naturally aspirated 1.5L petrol, driven by higher perceived running costs and lower forum reliability sentiment. That has not yet translated to the current 1.5L T-GDi (2024+), which has faced no material re-rating."
+    "The 1.4-litre T-GDi turbo petrol offered on the 2020 to 2023 SX(O) variant has weaker resale than the naturally aspirated 1.5-litre petrol, driven by higher perceived running costs and lower forum reliability sentiment. That has not yet translated to the current 1.5-litre T-GDi (2024+), which has faced no material re-rating.",
+    "Variant hierarchy on the used market is sharply tiered: SX and SX(O) command the strongest liquidity, with S and EX trims sitting 6 to 8% below SX at the same vintage and km band. That is a wider spread than the pre-2020 Creta showed, driven by how aggressively the 2020 refresh loaded features into the SX and above. The base E trim is rarely available used, and when it does appear it discounts heavier than the ex-showroom gap predicts.",
+    "The IVT petrol automatic on the 1.5-litre NA engine has slightly weaker resale than the 7-speed DCT turbo petrol despite better reliability sentiment on forums. The pattern is driven by buyer self-selection: DCT buyers skew enthusiast, keep cars shorter, and buy used more actively, so the DCT turbo petrol turns over faster and at firmer prices in Mumbai, Bengaluru and Pune.",
+    "Panoramic sunroof is a demand lever in Mumbai and Bengaluru, adding 1 to 2% at resale on units with a verified drain-clog clean in the service record. Cars without the sunroof trade at a steeper discount than the ex-showroom gap would suggest, especially on SX(O) spec where the sunroof is an expected feature at that price point.",
+    "Delhi NCR diesel buyers heavily favour post-2018 CRDi Creta cars because of the 10-year cutoff arithmetic. A 2020 car has roughly 4 years of registration life remaining in NCR by end of 2030, a 2024 facelift car has 8 years. That math is now explicitly priced into the NCR used market and widens the 2024+ diesel premium in NCR by 3 to 4 percentage points compared with other metros where the cutoff does not apply."
   ],
   "commonIssues": [
     "BlueLink connectivity dropouts on 2020 to 2022 units before the March 2022 firmware update. Verify at inspection; the fix is a dealer-side flash.",
@@ -759,20 +763,20 @@
       "a": "A well-maintained Creta retains approximately 78% of its ex-showroom price after two years, 71% after three years, and 56% after five years. For a 2022 SX petrol with 25,000 to 50,000 km, the current fair-market band is roughly ₹10.12 to ₹11.64 lakh."
     },
     {
-      "q": "Does the Creta hold value better than the Kia Seltos?",
-      "a": "Yes, by a meaningful margin. The Creta retains about 71% at three years versus roughly 63% for the Seltos, driven by Hyundai's larger service network and the Creta's longer brand history in India. In smaller metros and tier-2 cities, the gap can widen further in Creta's favour."
+      "q": "How did the 2024 facelift affect used Creta prices?",
+      "a": "The January 2024 facelift pulled pre-facelift 2020 to 2023 Creta cars down by 4 to 6% at resale, a sharper re-rating than a mid-cycle refresh usually drives. The gap is widest at the top of the trim ladder (SX(O), where the new ADAS feature set created a visible generational divide) and narrowest on E and S trims where the feature differences are less visible to used buyers."
     },
     {
-      "q": "Is a diesel Creta a good used-car buy?",
-      "a": "Yes, particularly for buyers with high annual mileage (above 15,000 km per year) or those outside NCR. The 1.5L CRDi engine has a strong reliability record, and diesel Creta trades 6 to 9% above equivalent petrol in most metros. In NCR, factor in the 10-year diesel cutoff before buying pre-2017 cars."
+      "q": "Should I buy a 1.4 T-GDi or the 1.5 NA petrol Creta used?",
+      "a": "The 1.4 T-GDi (2020 to 2023) trades 5 to 8% below the equivalent 1.5 NA at the same age and km, driven by higher perceived running costs and weaker forum reliability sentiment. For buyers planning to keep the car 3+ years, the 1.4 T-GDi offers better value per rupee. For buyers planning to resell inside 18 months, the NA petrol loses less."
     },
     {
-      "q": "Which is the best city to sell a Creta?",
-      "a": "Bengaluru currently trades at approximately +5% above the national mid, followed by Mumbai at +4%. Chennai, Delhi NCR and Hyderabad are all at +2 to +3%. Kolkata is soft at −2%."
+      "q": "Does the panoramic sunroof add resale value on a used Creta?",
+      "a": "Yes, by roughly 1 to 2% at resale in Mumbai and Bengaluru, but only on units with a verified drain-clog clean in the service record. Clogged drains cause water ingress into the A-pillar, which shows up at inspection and can swing an offer down by 3 to 4%. SX(O) spec units without the sunroof are rare and trade at a steeper discount than the ex-showroom gap predicts."
     },
     {
-      "q": "How much does a Creta depreciate per year?",
-      "a": "Roughly 13% in year one, 9% additional in year two, 7% in year three, and 7 to 8% per year through year five. The five-year retention of 56% is 5 percentage points above the mid-SUV segment average of 51%."
+      "q": "Creta vs Seltos: which holds value better in the used market?",
+      "a": "The Creta retains about 71% at three years versus roughly 63% for the Seltos, a meaningful eight-percentage-point gap. The gap widens further in tier-2 cities where Hyundai's service network depth matters more than Kia's younger brand presence. In NCR and Bengaluru metro cores where both brands have strong dealer networks, the gap narrows to 4 to 5 percentage points."
     }
   ],
   "relatedModels": [

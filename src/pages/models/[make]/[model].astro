@@ -279,6 +279,22 @@ const description = `${data.make} ${data.model} resale value in India: value ret
         </div>
       </section>
 
+      <!-- 6b. Known issues to check at inspection -->
+      {data.commonIssues?.length > 0 && (
+        <section aria-labelledby="issues-heading" class="mb-12">
+          <h2 id="issues-heading" class="text-2xl font-serif text-navy-900 mb-3">Known {data.model} issues that affect resale value</h2>
+          <p class="text-base text-graphite leading-relaxed mb-4">Issues that commonly surface at used-{data.model} inspection and the typical rupee impact on offer price. Verify each in the service history or at a physical inspection before closing a sale.</p>
+          <ul class="space-y-3 text-base text-graphite leading-relaxed">
+            {data.commonIssues.map((issue: string) => (
+              <li class="flex gap-3 border-l-4 border-cream-200 pl-4 py-1">
+                <span class="text-signal-600 font-semibold shrink-0">•</span>
+                <span>{issue}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <!-- 8. Methodology callout -->
       <section class="card-institutional bg-white border border-cream-200 mb-12 text-sm">
         <h2 class="text-lg font-serif text-navy-900 mb-2">How TheResaleValue calculates these numbers</h2>
