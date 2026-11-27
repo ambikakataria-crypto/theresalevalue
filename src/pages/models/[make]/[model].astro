@@ -91,8 +91,10 @@ const description = `${data.make} ${data.model} resale value in India: value ret
       <p class="text-lg text-graphite leading-relaxed mb-4">
         A look at how the {data.model} holds its value in the Indian used-car market. Below is the value-retention curve across year, kilometres, and fuel type, alongside variant-wise ex-showroom prices and city-level adjustments. For a rupee price band on your specific car, use the <a href="/valuation" class="text-signal-600 hover:underline">valuation calculator</a>.
       </p>
-      <div class="flex flex-wrap items-center gap-4 text-sm text-slate-soft">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-soft">
         <span>Data refreshed {new Date(data.lastRefreshedISO).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })} · {data.refreshCadence}</span>
+        <span class="hidden sm:inline">·</span>
+        <span>Reviewed by <a href="/authors/vaishnav-mishra" class="text-navy-900 font-medium underline decoration-cream-200 underline-offset-2 hover:decoration-signal-600 hover:text-signal-600 transition-colors">Vaishnav Mishra</a>, Head of Data Science</span>
       </div>
     </div>
   </section>

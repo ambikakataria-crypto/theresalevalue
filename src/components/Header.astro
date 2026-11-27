@@ -9,10 +9,89 @@ const nav = [
 ];
 
 // Models dropdown, resale value reports per make/model.
-// Add new entries here as more model pages ship.
-const modelPages = [
-  { href: '/models/maruti/swift', label: 'Maruti Swift', tag: 'B-segment hatch' },
+// Grouped by make so the ~50-entry list stays scannable.
+const modelGroups: { make: string; models: { label: string; slug: string }[] }[] = [
+  { make: 'Maruti', models: [
+    { label: 'Alto K10', slug: 'alto-k10' },
+    { label: 'Brezza', slug: 'brezza' },
+    { label: 'Dzire', slug: 'dzire' },
+    { label: 'Fronx', slug: 'fronx' },
+    { label: 'Jimny', slug: 'jimny' },
+    { label: 'S-Presso', slug: 's-presso' },
+    { label: 'Swift', slug: 'swift' },
+    { label: 'Wagon R', slug: 'wagon-r' },
+  ]},
+  { make: 'Hyundai', models: [
+    { label: 'Alcazar', slug: 'alcazar' },
+    { label: 'Aura', slug: 'aura' },
+    { label: 'Creta', slug: 'creta' },
+    { label: 'Exter', slug: 'exter' },
+    { label: 'Grand i10 Nios', slug: 'grand-i10-nios' },
+    { label: 'i20', slug: 'i20' },
+    { label: 'Venue', slug: 'venue' },
+    { label: 'Verna', slug: 'verna' },
+  ]},
+  { make: 'Tata', models: [
+    { label: 'Altroz', slug: 'altroz' },
+    { label: 'Harrier', slug: 'harrier' },
+    { label: 'Nexon', slug: 'nexon' },
+    { label: 'Punch', slug: 'punch' },
+    { label: 'Sierra', slug: 'sierra' },
+    { label: 'Tiago', slug: 'tiago' },
+  ]},
+  { make: 'Mahindra', models: [
+    { label: 'Bolero', slug: 'bolero' },
+    { label: 'Bolero Neo', slug: 'bolero-neo' },
+    { label: 'Scorpio', slug: 'scorpio' },
+    { label: 'Scorpio N', slug: 'scorpio-n' },
+    { label: 'Thar', slug: 'thar' },
+  ]},
+  { make: 'Toyota', models: [
+    { label: 'Camry', slug: 'camry' },
+    { label: 'Fortuner', slug: 'fortuner' },
+    { label: 'Glanza', slug: 'glanza' },
+    { label: 'Hilux', slug: 'hilux' },
+    { label: 'Hyryder', slug: 'hyryder' },
+    { label: 'Innova Crysta', slug: 'innova-crysta' },
+    { label: 'Innova Hycross', slug: 'innova-hycross' },
+    { label: 'Land Cruiser 300', slug: 'land-cruiser-300' },
+  ]},
+  { make: 'Kia', models: [
+    { label: 'Carens', slug: 'carens' },
+    { label: 'Seltos', slug: 'seltos' },
+    { label: 'Sonet', slug: 'sonet' },
+  ]},
+  { make: 'Honda', models: [
+    { label: 'Amaze', slug: 'amaze' },
+    { label: 'City', slug: 'city' },
+  ]},
+  { make: 'Renault', models: [
+    { label: 'Kiger', slug: 'kiger' },
+    { label: 'Triber', slug: 'triber' },
+  ]},
+  { make: 'Nissan', models: [
+    { label: 'Magnite', slug: 'magnite' },
+  ]},
+  { make: 'MG', models: [
+    { label: 'Hector', slug: 'hector' },
+  ]},
+  { make: 'Jeep', models: [
+    { label: 'Compass', slug: 'compass' },
+  ]},
+  { make: 'Volkswagen', models: [
+    { label: 'Virtus', slug: 'virtus' },
+  ]},
+  { make: 'Land Rover', models: [
+    { label: 'Defender', slug: 'defender' },
+    { label: 'Range Rover', slug: 'range-rover' },
+  ]},
+  { make: 'Mercedes-Benz', models: [
+    { label: 'E-Class', slug: 'e-class' },
+    { label: 'G-Class', slug: 'g-class' },
+  ]},
 ];
+// Flatten make slug with lowercase for URL building
+const makeSlug = (m: string) => m.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const modelsActive = pathname.startsWith('/models/');
 ---
 <header class="border-b border-cream-200 bg-cream/95 backdrop-blur-sm sticky top-0 z-50">
@@ -57,17 +136,29 @@ const modelsActive = pathname.startsWith('/models/');
             <path d="M3 4.5 L6 7.5 L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </summary>
-        <div class="absolute top-full left-0 mt-1 min-w-[240px] bg-white border border-cream-200 rounded-md shadow-lg z-50 overflow-hidden">
-          {modelPages.map((m) => (
-            <a
-              href={m.href}
-              class="block px-4 py-2.5 text-sm hover:bg-cream-100 no-underline hover:no-underline border-b border-cream-200 last:border-b-0"
-            >
-              <div class="font-medium text-navy-900">{m.label}</div>
-              <div class="text-xs text-slate-soft mt-0.5">{m.tag}</div>
-            </a>
-          ))}
-          <div class="px-4 py-2.5 text-xs text-slate-soft bg-cream-100">More models coming. See the <a href="/changelog" class="text-signal-600 hover:underline">changelog</a>.</div>
+        <div class="absolute top-full left-0 mt-1 w-[720px] max-w-[92vw] bg-white border border-cream-200 rounded-md shadow-lg z-50 p-5 max-h-[70vh] overflow-y-auto">
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-5">
+            {modelGroups.map((g) => (
+              <div>
+                <div class="text-xs uppercase tracking-widest text-slate-soft mb-2 font-semibold">{g.make}</div>
+                <ul class="space-y-1">
+                  {g.models.map((m) => (
+                    <li>
+                      <a
+                        href={`/models/${makeSlug(g.make)}/${m.slug}`}
+                        class="block text-sm text-navy-900 hover:text-signal-600 no-underline hover:no-underline py-0.5"
+                      >
+                        {m.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div class="mt-5 pt-4 border-t border-cream-200 text-xs text-slate-soft">
+            Resale value reports refreshed monthly from transaction data. Can't find your model? Try the <a href="/valuation" class="text-signal-600 hover:underline">valuation calculator</a>.
+          </div>
         </div>
       </details>
 
