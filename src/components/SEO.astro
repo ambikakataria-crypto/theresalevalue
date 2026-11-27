@@ -26,7 +26,10 @@ const fullTitle = title.includes('Resale Value') ? title : `${title} | The Resal
 <meta name="description" content={description} />
 <link rel="canonical" href={canonicalURL} />
 
-{noindex && <meta name="robots" content="noindex, nofollow" />}
+{noindex
+  ? <meta name="robots" content="noindex, nofollow" />
+  : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+}
 
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
